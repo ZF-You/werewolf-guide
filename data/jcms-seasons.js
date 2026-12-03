@@ -2343,27 +2343,72 @@ window.JCMS_SEASONS = {
           "seasonTitle": "昆仑归墟",
           "pubdate": 1796225966,
           "aid": 117717436728540
+        },
+        {
+          "title": "20261203 决赛 Day-3 第一局-预女猎白混",
+          "bvid": "BV1ofk1zmEif",
+          "url": "https://www.bilibili.com/video/BV1ofk1zmEif",
+          "duration": 6653,
+          "board": "预女猎白混",
+          "stage": "决赛",
+          "issue": "",
+          "game": "第一局",
+          "date": "2026-12-03",
+          "section": "正片",
+          "seasonTitle": "昆仑归墟",
+          "pubdate": 1796311634,
+          "aid": 117723040318392
+        },
+        {
+          "title": "20261203 决赛 Day-3 第二局-诡术之境",
+          "bvid": "BV1ifk1zUEm4",
+          "url": "https://www.bilibili.com/video/BV1ifk1zUEm4",
+          "duration": 4798,
+          "board": "诡术之境",
+          "stage": "决赛",
+          "issue": "",
+          "game": "第二局",
+          "date": "2026-12-03",
+          "section": "正片",
+          "seasonTitle": "昆仑归墟",
+          "pubdate": 1796311596,
+          "aid": 117723040451009
+        },
+        {
+          "title": "20261203 决赛 Day-3 第三局-机械狼通灵师",
+          "bvid": "BV1dfk1zmEfj",
+          "url": "https://www.bilibili.com/video/BV1dfk1zmEfj",
+          "duration": 2717,
+          "board": "机械狼通灵师",
+          "stage": "决赛",
+          "issue": "",
+          "game": "第三局",
+          "date": "2026-12-03",
+          "section": "正片",
+          "seasonTitle": "昆仑归墟",
+          "pubdate": 1796311481,
+          "aid": 117723040320457
         }
       ],
       "boards": [
         {
           "name": "机械狼通灵师",
-          "count": 59
+          "count": 60
         },
         {
           "name": "预女猎白混",
-          "count": 46
+          "count": 47
         },
         {
           "name": "假面舞会",
           "count": 13
         },
         {
-          "name": "盗宝大师",
-          "count": 12
+          "name": "诡术之境",
+          "count": 13
         },
         {
-          "name": "诡术之境",
+          "name": "盗宝大师",
           "count": 12
         },
         {
@@ -2390,7 +2435,7 @@ window.JCMS_SEASONS = {
       "title": "昆仑归墟",
       "sourceTitle": "合集·昆仑归墟",
       "completed": false,
-      "episodeCount": 156
+      "episodeCount": 159
     },
     {
       "id": 8209896,
