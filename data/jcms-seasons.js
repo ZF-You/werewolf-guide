@@ -2388,20 +2388,65 @@ window.JCMS_SEASONS = {
           "seasonTitle": "昆仑归墟",
           "pubdate": 1796311481,
           "aid": 117723040320457
+        },
+        {
+          "title": "20261204 决赛 Day-4 第一局-预女猎白混",
+          "bvid": "BV1gik4zQEfg",
+          "url": "https://www.bilibili.com/video/BV1gik4zQEfg",
+          "duration": 3413,
+          "board": "预女猎白混",
+          "stage": "决赛",
+          "issue": "",
+          "game": "第一局",
+          "date": "2026-12-04",
+          "section": "正片",
+          "seasonTitle": "昆仑归墟",
+          "pubdate": 1796398059,
+          "aid": 117728727860231
+        },
+        {
+          "title": "20261204 决赛 Day-4 第二局-假面舞会",
+          "bvid": "BV1Dik4zDEBX",
+          "url": "https://www.bilibili.com/video/BV1Dik4zDEBX",
+          "duration": 2046,
+          "board": "假面舞会",
+          "stage": "决赛",
+          "issue": "",
+          "game": "第二局",
+          "date": "2026-12-04",
+          "section": "正片",
+          "seasonTitle": "昆仑归墟",
+          "pubdate": 1796398064,
+          "aid": 117728727795210
+        },
+        {
+          "title": "20261204 决赛 Day-4 第三局-机械狼通灵师",
+          "bvid": "BV13ik4zQEHu",
+          "url": "https://www.bilibili.com/video/BV13ik4zQEHu",
+          "duration": 7194,
+          "board": "机械狼通灵师",
+          "stage": "决赛",
+          "issue": "",
+          "game": "第三局",
+          "date": "2026-12-04",
+          "section": "正片",
+          "seasonTitle": "昆仑归墟",
+          "pubdate": 1796398370,
+          "aid": 117728727859468
         }
       ],
       "boards": [
         {
           "name": "机械狼通灵师",
-          "count": 60
+          "count": 61
         },
         {
           "name": "预女猎白混",
-          "count": 47
+          "count": 48
         },
         {
           "name": "假面舞会",
-          "count": 13
+          "count": 14
         },
         {
           "name": "诡术之境",
@@ -2435,7 +2480,7 @@ window.JCMS_SEASONS = {
       "title": "昆仑归墟",
       "sourceTitle": "合集·昆仑归墟",
       "completed": false,
-      "episodeCount": 159
+      "episodeCount": 162
     },
     {
       "id": 8209896,
